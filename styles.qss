@@ -1,0 +1,286 @@
+#obox-window {
+    background: {{BG_CANVAS}};
+}
+#obox-titlebar {
+    background: {{BG_CANVAS}};
+}
+#obox-title {
+    color: {{TEXT_PRIMARY}};
+    font-size: {{FONT_SMALL}}px;
+    font-weight: 600;
+}
+#obox-lang,#obox-min,#obox-max,#obox-close {
+    border: none;
+    border-radius: {{RADIUS_SM}}px;
+    background: transparent;
+    color: {{TEXT_MUTED}};
+    font-size: {{FONT_SMALL}}px;
+}
+#obox-lang:hover,#obox-min:hover,#obox-max:hover {
+    background: {{BG_SUBTLE}};
+    color: {{TEXT_PRIMARY}};
+}
+#obox-close:hover {
+    background: {{DANGER}};
+    color: {{ACCENT_FG}};
+}
+
+QWidget {
+    color: {{TEXT_PRIMARY}};
+    font-family: "{{FONT_FAMILY}}", "Noto Sans SC", "Microsoft YaHei UI", "Segoe UI", sans-serif;
+    font-size: {{FONT_BODY}}px;
+}
+#obox-body,#obox-home,#obox-view-root {
+    background: {{BG_CANVAS}};
+}
+#obox-rail {
+    background: {{BG_SUBTLE}};
+}
+#obox-bottom {
+    background: {{BG_SUBTLE}};
+}
+#obox-bottom-view {
+    background: transparent;
+}
+QLabel {
+    color: {{TEXT_PRIMARY}};
+    background: transparent;
+}
+QPushButton {
+    border: none;
+    border-radius: {{RADIUS_SM}}px;
+    padding: 6px 16px;
+    background: {{BG_SUBTLE}};
+    color: {{TEXT_PRIMARY}};
+}
+QPushButton:hover {
+    background: {{ACCENT_SOFT}};
+    color: {{ACCENT}};
+}
+QPushButton#obox-primary {
+    background: {{ACCENT}};
+    color: {{ACCENT_FG}};
+    border: none;
+    border-radius: {{RADIUS_SM}}px;
+    padding: 4px 14px;
+    min-height: 32px;
+}
+QPushButton#obox-primary:hover {
+    background: {{ACCENT_HOVER}};
+    color: {{ACCENT_FG}};
+}
+QPushButton#obox-primary:disabled {
+    background: {{BG_SUBTLE}};
+    color: {{TEXT_MUTED}};
+}
+QLineEdit,QTextEdit {
+    border: 1px solid {{BORDER_HAIRLINE}};
+    border-radius: {{RADIUS_SM}}px;
+    padding: 6px 10px;
+    background: {{BG_SURFACE}};
+    color: {{TEXT_PRIMARY}};
+    selection-background-color: {{ACCENT_SOFT}};
+    selection-color: {{TEXT_PRIMARY}};
+}
+QLineEdit:focus,QTextEdit:focus {
+    border: 1px solid {{ACCENT}};
+}
+QLineEdit:disabled,QTextEdit:disabled {
+    background: {{BG_SUBTLE}};
+    color: {{TEXT_MUTED}};
+}
+QComboBox {
+    border: 1px solid {{BORDER_HAIRLINE}};
+    border-radius: {{RADIUS_SM}}px;
+    padding: 6px 10px;
+    background: {{BG_SURFACE}};
+    color: {{TEXT_PRIMARY}};
+}
+QComboBox:focus {
+    border: 1px solid {{ACCENT}};
+}
+QComboBox QAbstractItemView {
+    border: 1px solid {{BORDER_HAIRLINE}};
+    background: {{BG_SURFACE}};
+    color: {{TEXT_PRIMARY}};
+    selection-background-color: {{ACCENT_SOFT}};
+    selection-color: {{TEXT_PRIMARY}};
+}
+QComboBox::drop-down {
+    border: none;
+    width: 0px;
+}
+QComboBox::down-arrow {
+    image: none;
+}
+QPushButton#obox-tab {
+    border: none;
+    background: transparent;
+    color: {{TEXT_MUTED}};
+    padding: 6px 0 8px 0;
+    border-bottom: 2px solid transparent;
+}
+QPushButton#obox-tab:hover {
+    color: {{TEXT_PRIMARY}};
+}
+QPushButton#obox-tab:checked {
+    color: {{ACCENT}};
+    border-bottom: 2px solid {{ACCENT}};
+}
+#obox-toast {
+    background: {{BG_SURFACE}};
+    border: 1px solid {{BORDER_HAIRLINE}};
+    border-radius: {{RADIUS_LG}}px;
+}
+#obox-toast-title {
+    color: {{TEXT_PRIMARY}};
+    font-size: {{FONT_SMALL}}px;
+    font-weight: 600;
+}
+#obox-toast-body {
+    color: {{TEXT_MUTED}};
+    font-size: {{FONT_SMALL}}px;
+}
+#obox-tray-menu {
+    background: {{BG_SURFACE}};
+    border: 1px solid {{BORDER_HAIRLINE}};
+    border-radius: {{RADIUS_LG}}px;
+    padding: 6px;
+    min-width: 228px;
+}
+#obox-tray-menu::item {
+    padding: 10px 14px;
+    min-height: 24px;
+    border-radius: {{RADIUS_SM}}px;
+    color: {{TEXT_PRIMARY}};
+}
+#obox-tray-menu::item:selected {
+    background: {{ACCENT_SOFT}};
+    color: {{ACCENT}};
+}
+#obox-tray-menu::separator {
+    height: 1px;
+    background: {{BORDER_HAIRLINE}};
+    margin: 6px 10px;
+}
+#obox-tray-menu::indicator {
+    width: 14px;
+    height: 14px;
+}
+#obox-modal-overlay {
+    background: rgba(0, 0, 0, 0.55);
+}
+#obox-modal-card {
+    background: {{BG_SURFACE}};
+    border: 1px solid {{BORDER_HAIRLINE}};
+    border-radius: {{RADIUS_LG}}px;
+}
+#obox-modal-badge {
+    background: {{ACCENT}};
+    color: {{ACCENT_FG}};
+    border-radius: {{RADIUS_SM}}px;
+    font-size: {{FONT_MICRO}}px;
+    font-weight: 700;
+}
+#obox-modal-title {
+    color: {{TEXT_PRIMARY}};
+    font-size: {{FONT_H3}}px;
+    font-weight: 600;
+}
+#obox-modal-body {
+    color: {{TEXT_MUTED}};
+}
+#obox-home-title {
+    color: {{TEXT_PRIMARY}};
+    font-size: {{FONT_H1}}px;
+    font-weight: 600;
+}
+#obox-home-hint {
+    color: {{TEXT_MUTED}};
+    font-size: {{FONT_BODY}}px;
+}
+QSlider::groove:horizontal {
+    height: 6px;
+    border-radius: {{RADIUS_LG}}px;
+    background: {{BG_SUBTLE}};
+}
+QSlider::sub-page:horizontal {
+    background: {{ACCENT}};
+    border-radius: {{RADIUS_LG}}px;
+}
+QSlider::handle:horizontal {
+    width: 18px;
+    height: 18px;
+    margin: -6px 0;
+    border: 2px solid {{BG_SURFACE}};
+    border-radius: {{RADIUS_LG}}px;
+    background: {{ACCENT}};
+}
+QTableWidget {
+    border: 1px solid {{BORDER_HAIRLINE}};
+    border-radius: {{RADIUS_LG}}px;
+    background: {{BG_SURFACE}};
+    color: {{TEXT_PRIMARY}};
+    gridline-color: transparent;
+}
+QHeaderView {
+    background: transparent;
+}
+QHeaderView::section {
+    border: none;
+    border-bottom: 1px solid {{BORDER_HAIRLINE}};
+    background: {{BG_SUBTLE}};
+    color: {{TEXT_SECONDARY}};
+    padding: 8px 10px;
+}
+QTableCornerButton::section {
+    background: {{BG_SUBTLE}};
+    border: none;
+}
+QScrollBar:vertical {
+    background: transparent;
+    width: 8px;
+    margin: 2px;
+}
+QScrollBar::handle:vertical {
+    background: {{BORDER_STRONG}};
+    border-radius: {{RADIUS_SM}}px;
+    min-height: 28px;
+}
+QScrollBar::handle:vertical:hover {
+    background: {{TEXT_MUTED}};
+}
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0;
+    width: 0;
+}
+QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
+    background: transparent;
+}
+QScrollBar:horizontal {
+    background: transparent;
+    height: 8px;
+    margin: 2px;
+}
+QScrollBar::handle:horizontal {
+    background: {{BORDER_STRONG}};
+    border-radius: {{RADIUS_SM}}px;
+    min-width: 28px;
+}
+QScrollBar::handle:horizontal:hover {
+    background: {{TEXT_MUTED}};
+}
+QScrollBar::add-line:horizontal, QScrollBar::sub-line:horizontal {
+    height: 0;
+    width: 0;
+}
+QScrollBar::add-page:horizontal, QScrollBar::sub-page:horizontal {
+    background: transparent;
+}
+QToolTip {
+    background: {{TEXT_PRIMARY}};
+    color: {{BG_SURFACE}};
+    border: 1px solid {{BORDER_STRONG}};
+    border-radius: {{RADIUS_SM}}px;
+    padding: 6px 10px;
+}
